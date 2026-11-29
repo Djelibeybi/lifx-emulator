@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v3.15.2 (2026-11-29)
+
+### Bug Fixes
+
+- **specs**: Model the Floor Lamp Spot as a 3x1 matrix
+  ([`cc53018`](https://github.com/Djelibeybi/lifx-emulator/commit/cc53018c0bf0a9da64856e9bce5c300038a137bc))
+
+
 ## v3.15.1 (2026-11-25)
 
 ### Bug Fixes
