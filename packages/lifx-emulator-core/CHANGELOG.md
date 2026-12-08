@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v3.15.3 (2026-12-08)
+
+### Bug Fixes
+
+- Update upstream product registry
+  ([`5d9a04e`](https://github.com/Djelibeybi/lifx-emulator/commit/5d9a04e3ec9e6f5dcbf2d65d3a8fdc208f1699bf))
+
+
 ## v3.15.2 (2026-11-29)
 
 ### Bug Fixes
