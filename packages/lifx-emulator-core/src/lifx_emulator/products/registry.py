@@ -203,7 +203,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     10: ProductInfo(
         pid=10,
-        name="LIFX White 800 (LV)",
+        name="LIFX White 800",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2700, max=6500),
@@ -211,7 +211,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     11: ProductInfo(
         pid=11,
-        name="LIFX White 800 (HV)",
+        name="LIFX White 800",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2700, max=6500),
@@ -407,7 +407,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     39: ProductInfo(
         pid=39,
-        name="LIFX DL WW 700lm",
+        name="LIFX Downlight White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -415,7 +415,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     40: ProductInfo(
         pid=40,
-        name="LIFX DL Colour 700lm",
+        name="LIFX Downlight Colour",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -455,7 +455,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     49: ProductInfo(
         pid=49,
-        name="LIFX Mini C",
+        name="LIFX Color",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -463,7 +463,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     50: ProductInfo(
         pid=50,
-        name="LIFX Mini DD",
+        name="LIFX White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=1500, max=4000),
@@ -471,7 +471,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     51: ProductInfo(
         pid=51,
-        name="LIFX Mini W",
+        name="LIFX White",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2700, max=2700),
@@ -523,7 +523,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     57: ProductInfo(
         pid=57,
-        name="LIFX Candle C",
+        name="LIFX Candle Color",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -531,7 +531,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     59: ProductInfo(
         pid=59,
-        name="LIFX Mini C",
+        name="LIFX Color",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -539,7 +539,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     60: ProductInfo(
         pid=60,
-        name="LIFX Mini DD",
+        name="LIFX White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=1500, max=4000),
@@ -547,7 +547,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     61: ProductInfo(
         pid=61,
-        name="LIFX Mini W",
+        name="LIFX White",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2700, max=2700),
@@ -555,7 +555,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     62: ProductInfo(
         pid=62,
-        name="LIFX (A19) LCM3",
+        name="LIFX (A19)",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -563,7 +563,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     63: ProductInfo(
         pid=63,
-        name="LIFX (BR30) LCM3",
+        name="LIFX (BR30)",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -571,7 +571,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     64: ProductInfo(
         pid=64,
-        name="LIFX+ (A19) LCM3",
+        name="LIFX+ (A19)",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.INFRARED,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -579,7 +579,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     65: ProductInfo(
         pid=65,
-        name="LIFX+ (BR30) LCM3",
+        name="LIFX+ (BR30)",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.INFRARED,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -587,7 +587,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     66: ProductInfo(
         pid=66,
-        name="LIFX Mini W",
+        name="LIFX White",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2700, max=2700),
@@ -595,7 +595,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     67: ProductInfo(
         pid=67,
-        name="LIFX Candle WW",
+        name="LIFX Candle White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2200, max=6500),
@@ -603,7 +603,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     68: ProductInfo(
         pid=68,
-        name="LIFX Candle C",
+        name="LIFX Candle Color",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -635,7 +635,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     81: ProductInfo(
         pid=81,
-        name="LIFX Candle WW",
+        name="LIFX Candle White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2200, max=6500),
@@ -739,7 +739,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     96: ProductInfo(
         pid=96,
-        name="LIFX Candle WW",
+        name="LIFX Candle White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2200, max=6500),
@@ -795,7 +795,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     109: ProductInfo(
         pid=109,
-        name="LIFX NV A19 1100lm",
+        name="LIFX Nightvision A19",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.INFRARED,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -803,7 +803,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     110: ProductInfo(
         pid=110,
-        name="LIFX NV BR30 1100lm",
+        name="LIFX Nightvision BR30",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.INFRARED,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -811,7 +811,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     111: ProductInfo(
         pid=111,
-        name="LIFX NV A19 1200lm",
+        name="LIFX Nightvision A19",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.INFRARED,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -819,7 +819,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     112: ProductInfo(
         pid=112,
-        name="LIFX NV BR30 1100lm",
+        name="LIFX Nightvision BR30",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.INFRARED,
         temperature_range=TemperatureRange(min=2500, max=9000),
@@ -827,7 +827,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     113: ProductInfo(
         pid=113,
-        name="LIFX WW 800lm",
+        name="LIFX White to Warm 800lm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=1500, max=4000),
@@ -835,7 +835,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     114: ProductInfo(
         pid=114,
-        name="LIFX WW 1000lm",
+        name="LIFX White to Warm 1000lm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=1500, max=4000),
@@ -851,7 +851,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     116: ProductInfo(
         pid=116,
-        name="LIFX Switch US",
+        name="LIFX Switch",
         vendor=1,
         capabilities=ProductCapability.RELAYS | ProductCapability.BUTTONS,
         temperature_range=None,
@@ -899,7 +899,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     121: ProductInfo(
         pid=121,
-        name="LIFX DL",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -907,7 +907,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     122: ProductInfo(
         pid=122,
-        name="LIFX DL",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -915,7 +915,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     123: ProductInfo(
         pid=123,
-        name="LIFX Mini 3.1 Color US",
+        name="LIFX Mini Color",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -923,7 +923,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     124: ProductInfo(
         pid=124,
-        name="LIFX Mini 3.1 Color Intl",
+        name="LIFX Mini Colour",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -931,7 +931,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     125: ProductInfo(
         pid=125,
-        name="LIFX Mini 3.1 WW US",
+        name="LIFX Mini White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -939,7 +939,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     126: ProductInfo(
         pid=126,
-        name="LIFX Mini 3.1 WW Intl",
+        name="LIFX Mini White to Warm",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -947,7 +947,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     127: ProductInfo(
         pid=127,
-        name="LIFX Mini 3.1 W US",
+        name="LIFX Mini White",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2700, max=2700),
@@ -955,7 +955,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     128: ProductInfo(
         pid=128,
-        name="LIFX Mini 3.1 W Intl",
+        name="LIFX Mini White",
         vendor=1,
         capabilities=0,
         temperature_range=TemperatureRange(min=2700, max=2700),
@@ -1011,7 +1011,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     135: ProductInfo(
         pid=135,
-        name="LIFX GU10 Color US",
+        name="LIFX GU10 Color",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1019,7 +1019,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     136: ProductInfo(
         pid=136,
-        name="LIFX GU10 Color Intl",
+        name="LIFX GU10 Colour",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1027,7 +1027,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     137: ProductInfo(
         pid=137,
-        name="LIFX Candle C",
+        name="LIFX Candle Color",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1035,7 +1035,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     138: ProductInfo(
         pid=138,
-        name="LIFX Candle C",
+        name="LIFX Candle Colour",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1103,7 +1103,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     153: ProductInfo(
         pid=153,
-        name="LIFX PAR38 US",
+        name="LIFX PAR38",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1111,7 +1111,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     154: ProductInfo(
         pid=154,
-        name="LIFX PAR38 Intl",
+        name="LIFX PAR38",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1127,7 +1127,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     156: ProductInfo(
         pid=156,
-        name="LIFX A21 1000lm Intl",
+        name="LIFX A21",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1171,7 +1171,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     165: ProductInfo(
         pid=165,
-        name="LIFX A19 Intl",
+        name="LIFX A19",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1179,7 +1179,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     166: ProductInfo(
         pid=166,
-        name="LIFX BR30 Intl",
+        name="LIFX BR30",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1187,7 +1187,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     167: ProductInfo(
         pid=167,
-        name="LIFX DL AU",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1195,7 +1195,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     168: ProductInfo(
         pid=168,
-        name="LIFX DL US",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1275,7 +1275,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     178: ProductInfo(
         pid=178,
-        name="LIFX Downlight US",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1283,7 +1283,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     179: ProductInfo(
         pid=179,
-        name="LIFX Downlight US",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1291,7 +1291,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     180: ProductInfo(
         pid=180,
-        name="LIFX Downlight US",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1307,7 +1307,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     182: ProductInfo(
         pid=182,
-        name="LIFX Color A19 Intl",
+        name="LIFX Color A19",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1315,7 +1315,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     185: ProductInfo(
         pid=185,
-        name="LIFX Candle C",
+        name="LIFX Candle Color",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1323,7 +1323,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     186: ProductInfo(
         pid=186,
-        name="LIFX Candle C Intl",
+        name="LIFX Candle Colour",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1339,7 +1339,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     188: ProductInfo(
         pid=188,
-        name="LIFX Candle Intl",
+        name="LIFX Candle",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1355,7 +1355,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     192: ProductInfo(
         pid=192,
-        name="LIFX Everyday A19 Intl",
+        name="LIFX Everyday A19",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=2700, max=6500),
@@ -1371,7 +1371,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     202: ProductInfo(
         pid=202,
-        name="LIFX Ceiling 13x26 Intl",
+        name="LIFX Ceiling 33x66cm",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1430,7 +1430,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     208: ProductInfo(
         pid=208,
-        name="LIFX Everyday Lightstrip Intl",
+        name="LIFX Everyday Lightstrip",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MULTIZONE
@@ -1441,7 +1441,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     211: ProductInfo(
         pid=211,
-        name="LIFX Everyday Permanent Outdoor US",
+        name="LIFX Everyday Permanent Outdoor",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MULTIZONE
@@ -1461,7 +1461,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     214: ProductInfo(
         pid=214,
-        name="LIFX Permanent Outdoor Intl",
+        name="LIFX Permanent Outdoor",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MULTIZONE
@@ -1471,7 +1471,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     215: ProductInfo(
         pid=215,
-        name="LIFX Candle C",
+        name="LIFX Candle Color",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1479,7 +1479,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     216: ProductInfo(
         pid=216,
-        name="LIFX Candle C Intl",
+        name="LIFX Candle Colour",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1495,7 +1495,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     218: ProductInfo(
         pid=218,
-        name="LIFX Tube Intl",
+        name="LIFX Tube",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1513,7 +1513,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     220: ProductInfo(
         pid=220,
-        name="LIFX Luna Intl",
+        name="LIFX Luna",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MATRIX
@@ -1523,7 +1523,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     221: ProductInfo(
         pid=221,
-        name="LIFX Spot Intl",
+        name="LIFX Spot",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1531,7 +1531,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     222: ProductInfo(
         pid=222,
-        name="LIFX Path Intl",
+        name="LIFX Path",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1539,7 +1539,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     223: ProductInfo(
         pid=223,
-        name="LIFX DL",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1547,7 +1547,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     224: ProductInfo(
         pid=224,
-        name="LIFX DL Intl",
+        name="LIFX Downlight",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1555,7 +1555,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     225: ProductInfo(
         pid=225,
-        name="LIFX PAR38 Intl",
+        name="LIFX PAR38",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1571,7 +1571,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     229: ProductInfo(
         pid=229,
-        name="LIFX Path Intl",
+        name="LIFX Path",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1000, max=10000),
@@ -1579,7 +1579,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     259: ProductInfo(
         pid=259,
-        name="LIFX Round Path SuperColor US",
+        name="LIFX Path SuperColor (Round)",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1587,7 +1587,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     260: ProductInfo(
         pid=260,
-        name="LIFX Round Path SuperColor Intl",
+        name="LIFX Path SuperColor (Round)",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1595,7 +1595,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     261: ProductInfo(
         pid=261,
-        name="LIFX Spot SuperColor US",
+        name="LIFX Spot SuperColor",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1603,7 +1603,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     262: ProductInfo(
         pid=262,
-        name="LIFX Spot SuperColor Intl",
+        name="LIFX Spot SuperColor",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1611,7 +1611,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     263: ProductInfo(
         pid=263,
-        name="LIFX Floor Lamp Spot US",
+        name="LIFX Ultra Trio Floor Lamp",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MATRIX
@@ -1621,7 +1621,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     264: ProductInfo(
         pid=264,
-        name="LIFX Floor Lamp Spot Intl",
+        name="LIFX Ultra Trio Floor Lamp",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MATRIX
@@ -1639,7 +1639,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     266: ProductInfo(
         pid=266,
-        name='LIFX Ceiling 13" Intl',
+        name="LIFX Ceiling 33cm",
         vendor=1,
         capabilities=ProductCapability.COLOR | ProductCapability.MATRIX,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1657,7 +1657,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     268: ProductInfo(
         pid=268,
-        name="LIFX Mirror Intl",
+        name="LIFX Mirror",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MATRIX
@@ -1675,7 +1675,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     270: ProductInfo(
         pid=270,
-        name="LIFX Color Intl",
+        name="LIFX Color",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1691,7 +1691,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     272: ProductInfo(
         pid=272,
-        name="LIFX Color Intl",
+        name="LIFX Color",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1707,7 +1707,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     274: ProductInfo(
         pid=274,
-        name="LIFX Color Intl",
+        name="LIFX Color",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1725,7 +1725,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     276: ProductInfo(
         pid=276,
-        name="LIFX Luna Intl",
+        name="LIFX Luna",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MATRIX
@@ -1753,7 +1753,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     281: ProductInfo(
         pid=281,
-        name="LIFX SuperColor A21 Intl",
+        name="LIFX SuperColor A21",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1769,7 +1769,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     283: ProductInfo(
         pid=283,
-        name="LIFX SuperColor PAR38 Intl",
+        name="LIFX SuperColor PAR38",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1500, max=9000),
@@ -1777,7 +1777,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     300: ProductInfo(
         pid=300,
-        name="LIFX Everyday Permanent Outdoor US",
+        name="LIFX Everyday Permanent Outdoor",
         vendor=1,
         capabilities=ProductCapability.COLOR
         | ProductCapability.MULTIZONE
@@ -1787,7 +1787,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     317: ProductInfo(
         pid=317,
-        name="LIFX Color",
+        name="LIFX Ultra Color 800lm",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1000, max=10000),
@@ -1795,7 +1795,7 @@ PRODUCTS: dict[int, ProductInfo] = {
     ),
     318: ProductInfo(
         pid=318,
-        name="LIFX Color Intl",
+        name="LIFX Ultra Colour 800lm",
         vendor=1,
         capabilities=ProductCapability.COLOR,
         temperature_range=TemperatureRange(min=1000, max=10000),
