@@ -95,7 +95,7 @@ jobs:
         cp pyapp/target/${{ matrix.target }}/release/pyapp.exe ${{ matrix.asset_name }}
 
     - name: Upload release asset
-      uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60    # v3
+      uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3    # v3
       with:
         files: ${{ matrix.asset_name }}
       env:
