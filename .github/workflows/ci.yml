@@ -107,7 +107,7 @@ jobs:
       run: uv run --frozen pytest --cov-fail-under=80
 
     - name: Upload coverage to Codecov
-      uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5   # v7
+      uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32   # v7
       with:
         slug: Djelibeybi/lifx-emulator
         token: ${{ secrets.CODECOV_TOKEN }}
@@ -115,7 +115,7 @@ jobs:
 
     - name: Upload test results to Codecov
       if: ${{ !cancelled() }}
-      uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5   # v7
+      uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32   # v7
       with:
         report_type: test_results
         fail_ci_if_error: false
